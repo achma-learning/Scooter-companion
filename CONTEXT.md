@@ -42,7 +42,8 @@ _Last synced: 2026-10-23 @ Phases 3–5 on `claude/happy-sagan-x0wx57` (achma-le
   alternative: `RELEASE_KEYSTORE_BASE64` (+ `RELEASE_KEY_ALIAS`, `RELEASE_KEY_PASSWORD`).
   Build-time env: `APP_VERSION_CODE`, `APP_VERSION_NAME`.
 - **Fuel price:** `.github/workflows/fuel-price.yml` refreshes `fuel-price.json` on the
-  orphan `data` branch every Tuesday.
+  orphan `data` branch daily
+  (GlobalPetrolPrices.com, DailyFuels.com as fallback; a commit only on change).
 
 ## 3. Tech Stack
 - **Android:** Kotlin 1.9.24, JVM 17, minSdk 24, target/compile 35. AGP 8.5.2 with KSP.
@@ -56,7 +57,7 @@ _Last synced: 2026-10-23 @ Phases 3–5 on `claude/happy-sagan-x0wx57` (achma-le
   vanilla JS, **frozen**: bug fixes only).
 - **External services:** GitHub Releases (APK + update check, tap-only),
   `raw.githubusercontent.com/achma-learning/scooter-companion/data/fuel-price.json`
-  (tap-only), GlobalPetrolPrices.com (read by CI weekly). Nothing else.
+  (tap-only), GlobalPetrolPrices.com and, if it fails, DailyFuels.com (read by CI daily). Nothing else.
 
 ## 4. Code Map (The Important Files Only)
 **Android (`android-app/app/src/main/java/io/github/achmalearning/scootercompanion/`)**
