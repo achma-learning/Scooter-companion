@@ -39,8 +39,10 @@ plain text, including plate, VIN and photo, so share it only with people you tru
 
 The fill-up form has a **Today's price** button. Tapping it downloads one small public file,
 `fuel-price.json`, from `raw.githubusercontent.com` (this repository's `data` branch). The file
-holds Morocco's national average gasoline price; a weekly GitHub Action
-(`.github/workflows/fuel-price.yml`) copies it from GlobalPetrolPrices.com. Nothing about you or
+holds Morocco's national average gasoline price; a daily GitHub Action
+(`.github/workflows/fuel-price.yml`) copies it from GlobalPetrolPrices.com (or DailyFuels.com,
+which republishes the same data, if the first fails). Your phone never contacts either site.
+Nothing about you or
 your scooter is sent: it's a plain GET with no account, no cookies and no identifiers, though
 GitHub sees your IP address, as any website would.
 

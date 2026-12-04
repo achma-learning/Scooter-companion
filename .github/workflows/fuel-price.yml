@@ -1,15 +1,18 @@
 name: Fuel price
 
-# Once a week, reads Morocco's national average gasoline price and publishes it as
+# Once a day, reads Morocco's national average gasoline price and publishes it as
 # fuel-price.json on the `data` branch. The app and the website fetch that file only when the
 # owner taps "Today's price" in the fill-up form:
 #   https://raw.githubusercontent.com/<owner>/<repo>/data/fuel-price.json
 # The `data` branch holds nothing else, so these commits never touch main or trigger a release.
+# A commit happens only when the price or its date changes.
 
 on:
   schedule:
-    # GlobalPetrolPrices updates its Morocco series on Mondays; read it Tuesday morning.
-    - cron: '17 6 * * 2'
+    # GlobalPetrolPrices posts its Morocco figure on Mondays but sometimes revises it later in
+    # the week (30-Nov-2026 went from 14.85 to 14.35 MAD/L after the Tuesday read), so read
+    # it every morning. DailyFuels.com is the fallback (scripts/fuel/fetch_price.py).
+    - cron: '17 6 * * *'
   workflow_dispatch:
 
 permissions:

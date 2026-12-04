@@ -19,7 +19,7 @@ data class FuelPrice(
 )
 
 /**
- * "Today's price": Morocco's national average gasoline price, published weekly on the repo's
+ * "Today's price": Morocco's national average gasoline price, refreshed daily on the repo's
  * `data` branch by .github/workflows/fuel-price.yml. Same file and checks as web/js/fuelprice.js.
  */
 object FuelPriceClient {
