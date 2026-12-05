@@ -4,7 +4,7 @@
  "country": "MA",
  "fuel": "gasoline-95",
  "currency": "MAD",
- "pricePerLiter": 14.85,
+ "pricePerLiter": 14.35,
  "asOf": "2026-11-30",
  "source": "GlobalPetrolPrices.com",
  "sourceUrl": "https://www.globalpetrolprices.com/Morocco/gasoline_prices/",
