@@ -100,6 +100,7 @@ fun MoreScreen(nav: MoreNav) {
         }
         item { NavRow(Icons.Filled.Sos, stringResource(R.string.sos_title), stringResource(R.string.more_sos_sub), tint = LocalStatusColors.current.due, onClick = nav.sos) }
         if (agility) item { NavRow(Icons.Filled.Public, stringResource(R.string.more_wiki), vm.content.bike.wiki) { context.openUrl(vm.content.bike.wiki) } }
+        item { NavRow(Icons.Filled.Public, stringResource(R.string.more_safety), stringResource(R.string.more_safety_sub)) { context.openUrl("https://msf-usa.org/wp-content/uploads/2023/02/Sccoter-Riding-Safety-Tips-Booklet.pdf") } }
         item { SectionTitle(stringResource(R.string.more_app)) }
         item { NavRow(Icons.Filled.Settings, stringResource(R.string.more_settings), stringResource(R.string.more_settings_sub), onClick = nav.settings) }
         item {

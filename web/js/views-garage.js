@@ -442,6 +442,7 @@ export function more({ content: c }) {
     <div class="list">
       ${navRow('#/sos', 'siren', 'SOS & accident', 'Emergency numbers, dealers, what to do', 'var(--due)')}
       ${navRow(c.bike.wiki, 'external-link', 'Marrakech maintenance wiki', c.bike.wiki)}
+      ${navRow('https://msf-usa.org/wp-content/uploads/2023/02/Sccoter-Riding-Safety-Tips-Booklet.pdf', 'external-link', 'Scooter riding tips (MSF booklet)', 'Free safety booklet · opens in a new tab')}
     </div>
     ${section('App')}
     <div class="list">
