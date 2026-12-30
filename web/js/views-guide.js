@@ -168,7 +168,7 @@ export function oils({ content: c }) {
   const card = (t, grade, body) => `<div class="card"><p class="small muted bold">${t}</p><h2>${grade}</h2><p class="small" style="margin-top:4px">${body}</p></div>`;
   const html = `
     ${topbar('Oils')}
-    <div class="grid2">${card('Engine oil', '10W-40 → 10W-60', '700 ml · JASO MB<br>Drain: right, 17 mm<br>Every 2,000 km')}${card('Gear oil', '80W-90 GL-4', '120-150 ml<br>Drain: left rear, 12 mm<br>Every 4,000 km')}</div>
+    <div class="grid2">${card('Engine oil', '10W-40 → 10W-60', '700 ml · JASO MB<br>Drain: right, 17 mm<br>Every 2,000 km')}${card('Gear oil', '80W-90 GL-4', '100 ml (Euro 5: 150 ml)<br>Drain: left rear, 12 mm<br>Every 4,000 km')}</div>
     ${callout('Never mix them', 'Gear oil in the engine starves the cam and valves; engine oil in the gearbox lacks EP additives and pits the gears. Label your bottles ENGINE and GEARS.', 'var(--due)')}
     ${section('What to pour, when')}
     <div class="list">${c.oilStrategy.map((o) => `<div class="card"><p class="small bold" style="color:var(--primary)">${esc(o.period)}</p><h3>${esc(o.oil)}</h3><p class="small muted">${esc(o.price)} · change every ${esc(o.interval)}</p></div>`).join('')}</div>

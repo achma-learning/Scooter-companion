@@ -27,7 +27,7 @@ quick_specs = [
     {"label": "Engine", "value": "49.5 cc 4T SOHC air-cooled"},
     {"label": "Power", "value": "2.6 kW @ 7,500 rpm"},
     {"label": "Engine oil", "value": "700 ml · every 2,000 km"},
-    {"label": "Gear oil", "value": "80W-90 GL-4 · 120-150 ml"},
+    {"label": "Gear oil", "value": "80W-90 GL-4 · 100 ml"},
     {"label": "Tyres", "value": "F 1.75 bar · R 2.0 bar"},
     {"label": "Spark plug", "value": "NGK CR7HSA · 0.6-0.7 mm"},
     {"label": "Valves", "value": "IN/EX 0.08 mm cold"},
@@ -72,7 +72,7 @@ specs = [
     {"group": "Fluids & capacities", "rows": [
         ["Engine oil (factory)", "SAE 15W-40 API SF · 700 ml change / 800 ml rebuild"],
         ["Engine oil (Marrakech)", "10W-40 → 10W-50/60 in summer · JASO MB · semi/full synthetic"],
-        ["Gear oil", "80W-90 GL-4 · 120-150 ml"],
+        ["Gear oil", "80W-90 GL-4 · 100 ml change / 110 ml total (Euro 5 version: 150 / 180 ml)"],
         ["Brake fluid", "DOT 4"],
         ["Fuel", "Unleaded RON 92 min. · 5.0 L tank"],
         ["Coolant", "None — air-cooled"],
@@ -152,7 +152,7 @@ tasks = [
     {"id": "gear-oil", "cat": "oil", "name": "Gear oil change", "fr": "Vidange huile de pont",
      "intervalKm": 4000, "breakInKm": [300, 1000], "label": "300 · 1,000 km, then every 4,000 km",
      "factory": "5,000 km (KN10EM) · 4,000 km (KN10EE)", "severity": "high", "cost": "40-60 MAD", "guide": "gear-oil",
-     "notes": "80W-90 GL-4, 120-150 ml. Recommended: Ipone Transcoot 80W-90, 125 ml (47 MAD): one tube is enough, the manual (p. 33) gives 0.10 L per change; check GL-4 on the tube. Every other engine oil change. Missed one break-in change? Do it now — the cheapest insurance on the final drive."},
+     "notes": "80W-90 GL-4, 100 ml at a change (driver's manual p. 33; Euro 5 version: 150 ml). Recommended: Ipone Transcoot 80W-90, 125 ml (47 MAD), one tube per change, two on the Euro 5; check GL-4 on the tube. Every other engine oil change. Missed one break-in change? Do it now — the cheapest insurance on the final drive."},
     {"id": "air-filter-clean", "cat": "air", "name": "Air filter clean", "fr": "Nettoyage filtre à air",
      "intervalKm": 1000, "intervalMonths": 1, "label": "Every 1,000 km or monthly",
      "factory": "Every 1,000 km", "severity": "high", "cost": "5 MAD air at the station", "guide": "air-filter",
@@ -544,7 +544,7 @@ guides = [
      ],
      "tips": [["warn", "Don't confuse the plugs", "Engine drain: right side, 17 mm. Gear oil drain: left rear, 12 mm."]]},
     {"id": "gear-oil", "title": "Gear oil change", "interval": "300 · 1,000 km, then every 4,000 km", "time": "10 min", "difficulty": "Easy",
-     "need": ["~150 ml 80W-90 GL-4", "12 mm socket", "New aluminium washer", "Syringe or squeeze bottle"],
+     "need": ["100 ml 80W-90 GL-4 (Euro 5 version: 150 ml)", "12 mm socket", "New aluminium washer", "Syringe or squeeze bottle"],
      "steps": [
          ["Centre stand, level ground", "Pan under the left rear of the engine."],
          ["Remove the fill/check bolt first", "Upper bolt on the left gear case — proves you can refill before you drain."],
@@ -693,7 +693,7 @@ warnings = [
 
 parts = [
     ["Ipone R4000 SCOOT 1 L (recommended)", "10W-40 semi-synthetic 4T, JASO MB", "91", "Culture Moto (culturemoto.ma), Mob Shop Marrakech"],
-    ["Ipone Transcoot 125 ml (recommended)", "Gear oil 80W-90, one tube per change", "47", "Culture Moto (culturemoto.ma)"],
+    ["Ipone Transcoot 125 ml (recommended)", "Gear oil 80W-90, one tube per change (Euro 5: two)", "47", "Culture Moto (culturemoto.ma)"],
     ["Engine oil Motul 5100 1 L", "10W-40 semi-synthetic 4T", "~90", "Marjane, Total, moto shops"],
     ["Engine oil Motul 7100 1 L", "10W-40 full synthetic 4T", "~120", "Marjane, Total"],
     ["Ipone KATANA SCOOT 1 L", "Full synthetic scooter 4T", "~150", "Mob Shop Marrakech"],

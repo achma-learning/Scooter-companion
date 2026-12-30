@@ -24,7 +24,7 @@
   },
   {
    "label": "Gear oil",
-   "value": "80W-90 GL-4 · 120-150 ml"
+   "value": "80W-90 GL-4 · 100 ml"
   },
   {
    "label": "Tyres",
@@ -184,7 +184,7 @@
     ],
     [
      "Gear oil",
-     "80W-90 GL-4 · 120-150 ml"
+     "80W-90 GL-4 · 100 ml change / 110 ml total (Euro 5 version: 150 / 180 ml)"
     ],
     [
      "Brake fluid",
@@ -476,7 +476,7 @@
    "severity": "high",
    "cost": "40-60 MAD",
    "guide": "gear-oil",
-   "notes": "80W-90 GL-4, 120-150 ml. Recommended: Ipone Transcoot 80W-90, 125 ml (47 MAD): one tube is enough, the manual (p. 33) gives 0.10 L per change; check GL-4 on the tube. Every other engine oil change. Missed one break-in change? Do it now — the cheapest insurance on the final drive."
+   "notes": "80W-90 GL-4, 100 ml at a change (driver's manual p. 33; Euro 5 version: 150 ml). Recommended: Ipone Transcoot 80W-90, 125 ml (47 MAD), one tube per change, two on the Euro 5; check GL-4 on the tube. Every other engine oil change. Missed one break-in change? Do it now — the cheapest insurance on the final drive."
   },
   {
    "id": "air-filter-clean",
@@ -2261,7 +2261,7 @@
    "time": "10 min",
    "difficulty": "Easy",
    "need": [
-    "~150 ml 80W-90 GL-4",
+    "100 ml 80W-90 GL-4 (Euro 5 version: 150 ml)",
     "12 mm socket",
     "New aluminium washer",
     "Syringe or squeeze bottle"
@@ -2815,7 +2815,7 @@
   ],
   [
    "Ipone Transcoot 125 ml (recommended)",
-   "Gear oil 80W-90, one tube per change",
+   "Gear oil 80W-90, one tube per change (Euro 5: two)",
    "47",
    "Culture Moto (culturemoto.ma)"
   ],
