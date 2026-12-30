@@ -443,7 +443,7 @@
    "severity": "critical",
    "cost": "~100-200 MAD",
    "guide": "engine-oil",
-   "notes": "700 ml, JASO MB (dry clutch — never MA/MA2). Ipone R4000 SCOOT until 5,000 km, then KATANA SCOOT full synthetic. Summer: 10W-50/10W-60. The one item never to economise on."
+   "notes": "700 ml, JASO MB (dry clutch — never MA/MA2). Recommended: Ipone R4000 SCOOT 10W-40 (91 MAD/L) until 5,000 km, then KATANA SCOOT full synthetic. Summer: 10W-50/10W-60. The one item never to economise on."
   },
   {
    "id": "oil-screen",
@@ -476,7 +476,7 @@
    "severity": "high",
    "cost": "40-60 MAD",
    "guide": "gear-oil",
-   "notes": "80W-90 GL-4, 120-150 ml. Every other engine oil change. Missed one break-in change? Do it now — the cheapest insurance on the final drive."
+   "notes": "80W-90 GL-4, 120-150 ml. Recommended: Ipone Transcoot 80W-90, 125 ml (47 MAD): one tube is enough, the manual (p. 33) gives 0.10 L per change; check GL-4 on the tube. Every other engine oil change. Missed one break-in change? Do it now — the cheapest insurance on the final drive."
   },
   {
    "id": "air-filter-clean",
@@ -2753,8 +2753,8 @@
  "oilStrategy": [
   {
    "period": "0 → 5,000 km (break-in)",
-   "oil": "Ipone R4000 SCOOT 10W-40 semi-synthetic",
-   "price": "~120 MAD/L",
+   "oil": "Ipone R4000 SCOOT 10W-40 semi-synthetic (recommended)",
+   "price": "91 MAD/L",
    "interval": "2,000 km"
   },
   {
@@ -2808,6 +2808,18 @@
  ],
  "parts": [
   [
+   "Ipone R4000 SCOOT 1 L (recommended)",
+   "10W-40 semi-synthetic 4T, JASO MB",
+   "91",
+   "Culture Moto (culturemoto.ma), Mob Shop Marrakech"
+  ],
+  [
+   "Ipone Transcoot 125 ml (recommended)",
+   "Gear oil 80W-90, one tube per change",
+   "47",
+   "Culture Moto (culturemoto.ma)"
+  ],
+  [
    "Engine oil Motul 5100 1 L",
    "10W-40 semi-synthetic 4T",
    "~90",
@@ -2820,13 +2832,13 @@
    "Marjane, Total"
   ],
   [
-   "Ipone R4000 / KATANA SCOOT 1 L",
-   "Scooter 4T, JASO MB",
-   "120-150",
+   "Ipone KATANA SCOOT 1 L",
+   "Full synthetic scooter 4T",
+   "~150",
    "Mob Shop Marrakech"
   ],
   [
-   "Gear oil",
+   "Gear oil, other brands",
    "80W-90 GL-4",
    "40-60",
    "Marjane, auto parts"
@@ -3125,6 +3137,14 @@
   {
    "title": "Parts catalogue (exploded views)",
    "url": "https://www.bike-parts-kymco.uk/kymco-motorcycle/50-SCOOTER/AGILITY"
+  },
+  {
+   "title": "Ipone R4000 SCOOT 10W-40 1 L — 91 MAD",
+   "url": "https://culturemoto.ma/product/r4000-scoot-10w40-1l-15/"
+  },
+  {
+   "title": "Ipone Transcoot 125 ml — 47 MAD",
+   "url": "https://culturemoto.ma/product/transcoot-125ml-25/"
   },
   {
    "title": "Ipone 4T scooter oils",

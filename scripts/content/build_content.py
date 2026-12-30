@@ -144,7 +144,7 @@ tasks = [
      "intervalKm": 2000, "intervalMonths": 6, "breakInKm": [300, 1000, 2000, 3000],
      "label": "300 · 1,000 · 2,000 · 3,000 km, then every 2,000 km",
      "factory": "Every 2,000 km", "severity": "critical", "cost": "~100-200 MAD", "guide": "engine-oil",
-     "notes": "700 ml, JASO MB (dry clutch — never MA/MA2). Ipone R4000 SCOOT until 5,000 km, then KATANA SCOOT full synthetic. Summer: 10W-50/10W-60. The one item never to economise on."},
+     "notes": "700 ml, JASO MB (dry clutch — never MA/MA2). Recommended: Ipone R4000 SCOOT 10W-40 (91 MAD/L) until 5,000 km, then KATANA SCOOT full synthetic. Summer: 10W-50/10W-60. The one item never to economise on."},
     {"id": "oil-screen", "cat": "oil", "name": "Oil screen clean", "fr": "Nettoyage crépine d'huile",
      "intervalKm": 4000, "breakInKm": [300], "label": "Ideally each oil change · never over 4,000 km",
      "factory": "Every 4,000 km", "severity": "high", "cost": "Free with oil change", "guide": "engine-oil",
@@ -152,7 +152,7 @@ tasks = [
     {"id": "gear-oil", "cat": "oil", "name": "Gear oil change", "fr": "Vidange huile de pont",
      "intervalKm": 4000, "breakInKm": [300, 1000], "label": "300 · 1,000 km, then every 4,000 km",
      "factory": "5,000 km (KN10EM) · 4,000 km (KN10EE)", "severity": "high", "cost": "40-60 MAD", "guide": "gear-oil",
-     "notes": "80W-90 GL-4, 120-150 ml. Every other engine oil change. Missed one break-in change? Do it now — the cheapest insurance on the final drive."},
+     "notes": "80W-90 GL-4, 120-150 ml. Recommended: Ipone Transcoot 80W-90, 125 ml (47 MAD): one tube is enough, the manual (p. 33) gives 0.10 L per change; check GL-4 on the tube. Every other engine oil change. Missed one break-in change? Do it now — the cheapest insurance on the final drive."},
     {"id": "air-filter-clean", "cat": "air", "name": "Air filter clean", "fr": "Nettoyage filtre à air",
      "intervalKm": 1000, "intervalMonths": 1, "label": "Every 1,000 km or monthly",
      "factory": "Every 1,000 km", "severity": "high", "cost": "5 MAD air at the station", "guide": "air-filter",
@@ -676,7 +676,7 @@ storage = [
 ]
 
 oil_strategy = [
-    {"period": "0 → 5,000 km (break-in)", "oil": "Ipone R4000 SCOOT 10W-40 semi-synthetic", "price": "~120 MAD/L", "interval": "2,000 km"},
+    {"period": "0 → 5,000 km (break-in)", "oil": "Ipone R4000 SCOOT 10W-40 semi-synthetic (recommended)", "price": "91 MAD/L", "interval": "2,000 km"},
     {"period": "After 5,000 km", "oil": "Ipone KATANA SCOOT full synthetic", "price": "~150 MAD/L", "interval": "2,500-3,000 km"},
     {"period": "Nov-Apr", "oil": "10W-40 full synthetic (e.g. Motul 7100)", "price": "~120 MAD/L", "interval": "2,000 km"},
     {"period": "May-Oct", "oil": "10W-50 / 15W-50 full synthetic", "price": "~130-140 MAD/L", "interval": "2,000 km"},
@@ -692,10 +692,12 @@ warnings = [
 ]
 
 parts = [
+    ["Ipone R4000 SCOOT 1 L (recommended)", "10W-40 semi-synthetic 4T, JASO MB", "91", "Culture Moto (culturemoto.ma), Mob Shop Marrakech"],
+    ["Ipone Transcoot 125 ml (recommended)", "Gear oil 80W-90, one tube per change", "47", "Culture Moto (culturemoto.ma)"],
     ["Engine oil Motul 5100 1 L", "10W-40 semi-synthetic 4T", "~90", "Marjane, Total, moto shops"],
     ["Engine oil Motul 7100 1 L", "10W-40 full synthetic 4T", "~120", "Marjane, Total"],
-    ["Ipone R4000 / KATANA SCOOT 1 L", "Scooter 4T, JASO MB", "120-150", "Mob Shop Marrakech"],
-    ["Gear oil", "80W-90 GL-4", "40-60", "Marjane, auto parts"],
+    ["Ipone KATANA SCOOT 1 L", "Full synthetic scooter 4T", "~150", "Mob Shop Marrakech"],
+    ["Gear oil, other brands", "80W-90 GL-4", "40-60", "Marjane, auto parts"],
     ["Air filter element", "Viscous paper (HifloFiltro)", "50-100", "la-becanerie.com, AliExpress"],
     ["Spark plug", "NGK CR7HSA", "30-50", "Moto shops, Jumia"],
     ["Variator rollers ×6", "~6-7 g", "80-150", "la-becanerie.com, AliExpress"],
@@ -778,6 +780,8 @@ links = [
     {"title": "Marrakech maintenance wiki", "url": "https://achma-learning.github.io/kymco-agility-50-4T/"},
     {"title": "Workshop manual (KN10EM)", "url": "https://web.archive.org/web/20260310223918/https://www.azmotors.fr/eclates/MANUEL/PIECES_KYMCO/AGILITY-50-4T-E5-KN10EM-manuel-atelier.pdf"},
     {"title": "Parts catalogue (exploded views)", "url": "https://www.bike-parts-kymco.uk/kymco-motorcycle/50-SCOOTER/AGILITY"},
+    {"title": "Ipone R4000 SCOOT 10W-40 1 L — 91 MAD", "url": "https://culturemoto.ma/product/r4000-scoot-10w40-1l-15/"},
+    {"title": "Ipone Transcoot 125 ml — 47 MAD", "url": "https://culturemoto.ma/product/transcoot-125ml-25/"},
     {"title": "Ipone 4T scooter oils", "url": "https://www.ipone.com/en/motor-oil-ranges/4-stroke-scooters"},
     {"title": "Kymco Maroc (Instagram)", "url": "https://www.instagram.com/kymco.maroc/"},
     {"title": "Mhido Motors repair videos", "url": "https://www.youtube.com/@Mhidomotorskymco"},
