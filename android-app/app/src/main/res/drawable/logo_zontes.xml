@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Sharp modern angular Z crest with amber racing slash (Zontes heritage) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M9,11L39,11L35.5,17L21,17L39,31L39,37L9,37L12.5,31L27,31L9,17Z" />
+    <path
+        android:fillColor="#FFF59E0B"
+        android:pathData="M28,11L39,11L19,37L12,37Z" />
+</vector>

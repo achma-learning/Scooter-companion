@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#FF006B3F"
+        android:pathData="M12,0L36,0Q48,0 48,12L48,36Q48,48 36,48L12,48Q0,48 0,36L0,12Q0,0 12,0Z" />
+    <!-- Cooperative shield & gold emblem (MCMA identity) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.8"
+        android:strokeLineJoin="round"
+        android:pathData="M24,9L36,14L36,24C36,31.5 30.8,37 24,39.5C17.2,37 12,31.5 12,24L12,14Z" />
+    <path
+        android:fillColor="#FFFBBF24"
+        android:pathData="M24,16L29.5,24L24,32L18.5,24Z" />
+</vector>

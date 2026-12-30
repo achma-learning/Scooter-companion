@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#FF003781"
+        android:pathData="M12,0L36,0Q48,0 48,12L48,36Q48,48 36,48L12,48Q0,48 0,36L0,12Q0,0 12,0Z" />
+    <!-- Ring with 3 iconic vertical pillar bars (Allianz identity) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.8"
+        android:pathData="M24,8A16,16 0 1,1 23.99,8Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M16,19L19.5,19L19.5,32L16,32Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M22.25,15L25.75,15L25.75,32L22.25,32Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M28.5,19L32,19L32,32L28.5,32Z" />
+</vector>

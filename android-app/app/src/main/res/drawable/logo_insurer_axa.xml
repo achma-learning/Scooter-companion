@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#FF00008F"
+        android:pathData="M12,0L36,0Q48,0 48,12L48,36Q48,48 36,48L12,48Q0,48 0,36L0,12Q0,0 12,0Z" />
+    <!-- Navy with diagonal crimson slash & clean geometric cross (AXA identity) -->
+    <path
+        android:fillColor="#FFFF1721"
+        android:pathData="M34,8L41,8L16,40L9,40Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,15L20,15L24,23L21,27L16.5,19L13.5,27L10,27Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M29,21L32.5,21L38,34L34,34L32.5,30L28,30L26.5,34L23,34Z" />
+</vector>

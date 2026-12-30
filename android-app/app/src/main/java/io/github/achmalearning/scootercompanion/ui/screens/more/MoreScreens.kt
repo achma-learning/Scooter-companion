@@ -67,7 +67,8 @@ data class MoreNav(
     val guide: () -> Unit = {},
     val manual: () -> Unit = {},
     val model: () -> Unit = {},
-    val compare: () -> Unit = {}
+    val compare: () -> Unit = {},
+    val licence: () -> Unit = {}
 )
 
 @Composable
@@ -98,6 +99,7 @@ fun MoreScreen(nav: MoreNav) {
             if (agility) NavRow(Icons.Filled.MenuBook, stringResource(R.string.nav_guide), stringResource(R.string.more_guide_sub), onClick = nav.guide)
             else NavRow(Icons.Filled.MenuBook, stringResource(R.string.check_title), stringResource(R.string.check_every_ride) + " · " + stringResource(R.string.check_weekly), onClick = nav.guide)
         }
+        item { NavRow(Icons.Filled.Badge, stringResource(R.string.licence_title), stringResource(R.string.licence_more_sub), onClick = nav.licence) }
         item { NavRow(Icons.Filled.Sos, stringResource(R.string.sos_title), stringResource(R.string.more_sos_sub), tint = LocalStatusColors.current.due, onClick = nav.sos) }
         if (agility) item { NavRow(Icons.Filled.Public, stringResource(R.string.more_wiki), vm.content.bike.wiki) { context.openUrl(vm.content.bike.wiki) } }
         item { NavRow(Icons.Filled.Public, stringResource(R.string.more_safety), stringResource(R.string.more_safety_sub)) { context.openUrl("https://msf-usa.org/wp-content/uploads/2023/02/Sccoter-Riding-Safety-Tips-Booklet.pdf") } }

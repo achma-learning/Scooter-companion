@@ -553,4 +553,85 @@
     <string name="compare_carb">carburateur</string>
     <string name="compare_inj">injection</string>
     <string name="compare_yours">votre scooter</string>
+
+    <!-- Chronologie d'entretien & checklist scooter d'occasion -->
+    <string name="service_tab_timeline">Chronologie</string>
+    <string name="used_check_title">Checklist scooter d\'occasion</string>
+    <string name="used_check_complete">Remise à zéro terminée</string>
+    <string name="used_check_progress">%1$d / %2$d vérifiés</string>
+    <string name="used_check_bought_at">Acheté à %1$s</string>
+    <string name="used_check_body">Vérifiez ou remplacez ces éléments essentiels après l\'achat d\'un scooter d\'occasion pour repartir sur une base saine.</string>
+    <string name="used_check_mark_done">Fait</string>
+    <string name="used_check_done_body">Toutes les vérifications initiales sont enregistrées. Votre carnet d\'entretien repart sur de bonnes bases.</string>
+    <string name="timeline_title">Évolution de l\'entretien</string>
+    <string name="timeline_current_km">Compteur actuel : %1$s</string>
+    <string name="timeline_empty">Ajoutez des intervalles kilométriques pour voir vos prochains paliers.</string>
+    <string name="timeline_state_done">Fait</string>
+    <string name="timeline_state_due">À faire</string>
+    <string name="timeline_state_soon">Bientôt</string>
+    <string name="timeline_state_upcoming">À venir</string>
+
+    <!-- Guides huile moteur & transmission -->
+    <string name="care_oil_guide_title">Guide huile moteur</string>
+    <string name="care_oil_guide_sub">Vidange étape par étape, viscosité et chaleur au Maroc</string>
+    <string name="care_oil_spec_label">Huile recommandée</string>
+    <string name="care_oil_cap_label">Capacité d\'huile</string>
+    <string name="care_oil_heat_title">Conseil forte chaleur</string>
+    <string name="care_oil_heat_body">En été au Maroc et en circulation urbaine dense, vérifiez le niveau chaque semaine et raccourcissez les vidanges de 20 à 25 %% avec une huile 4T synthétique 10W-40 ou 10W-50.</string>
+    <string name="care_steps_title">Procédure étape par étape</string>
+    <string name="care_oil_step_1">Placez le scooter sur la béquille centrale sur sol plat, moteur coupé et tiède (attention au pot chaud).</string>
+    <string name="care_oil_step_2">Dévissez la jauge d\'huile et placez un bac de récupération sous le moteur.</string>
+    <string name="care_oil_step_3">Retirez le bouchon de vidange et laissez l\'ancienne huile s\'écouler entièrement. Nettoyez la crépine et remontez-la.</string>
+    <string name="care_oil_step_4">Resserrez le bouchon de vidange et versez le volume recommandé d\'huile 4T neuve.</string>
+    <string name="care_oil_step_5">Démarrez 1 minute, coupez 30 secondes puis vérifiez le niveau avec la jauge posée sans la visser.</string>
+    <string name="care_oil_log_action">Enregistrer une vidange moteur</string>
+
+    <string name="care_cvt_guide_title">Guide transmission &amp; huile de pont</string>
+    <string name="care_cvt_guide_sub">Vidange de boîte relais et contrôle courroie / galets CVT</string>
+    <string name="care_cvt_oil_label">Huile de transmission</string>
+    <string name="care_cvt_signs_title">Signes d\'usure CVT</string>
+    <string name="care_cvt_signs_body">Démarrage mou, moteur qui monte haut dans les tours sans avancer, vibrations au démarrage ou sifflement côté carter gauche indiquent qu\'il faut contrôler la courroie, les galets et l\'embrayage.</string>
+    <string name="care_cvt_step_1">Mettez le scooter sur la béquille centrale sur sol plat et attendez 2 à 3 minutes moteur coupé.</string>
+    <string name="care_cvt_step_2">Placez un bac sous le réducteur arrière, ouvrez d\'abord la vis de remplissage supérieure, puis la vis de vidange inférieure.</string>
+    <string name="care_cvt_step_3">Laissez toute l\'huile s\'écouler, puis remontez et serrez fermement la vis de vidange.</string>
+    <string name="care_cvt_step_4">Injectez de l\'huile de transmission SAE 80W-90 / 85W-140 jusqu\'au ras du trou de remplissage.</string>
+    <string name="care_cvt_step_5">Resserrez la vis de remplissage, essuyez toute trace d\'huile et vérifiez l\'étanchéité après un court trajet.</string>
+    <string name="care_cvt_log_action">Enregistrer la vidange de transmission</string>
+
+    <!-- Permis de conduire & code de la route (Maroc Loi 52-05 / 116.14) -->
+    <string name="licence_title">Permis &amp; code de la route</string>
+    <string name="licence_more_sub">Permis AM / A1 / A, amendes, points et distance d\'arrêt</string>
+    <string name="licence_for_your_scooter">Permis minimum : Catégorie %1$s</string>
+    <string name="licence_for_your_scooter_body">Pour votre scooter de %1$d cm³ au Maroc, le permis minimum requis est la catégorie %2$s (Loi 52-05).</string>
+    <string name="licence_categories_title">Catégories de permis (Maroc)</string>
+    <string name="licence_cat_header">Catégorie %1$s</string>
+    <string name="licence_your_cat">Votre scooter</string>
+    <string name="licence_min_age">%1$d ans+</string>
+    <string name="licence_desc_am">Cyclomoteurs et scooters 50 cm³ (≤50 cm³, max 50 km/h).</string>
+    <string name="licence_desc_a1">Motocycles légers et scooters de 51 à 125 cm³.</string>
+    <string name="licence_desc_a">Toutes motos et maxi-scooters au-delà de 125 cm³.</string>
+    <string name="licence_desc_b">Voitures particulières — autorise aussi la catégorie AM (≤50 cm³).</string>
+    <string name="licence_probation">Probatoire %1$d ans · %2$d pts</string>
+    <string name="licence_no_practical">Examen théorique uniquement (sans épreuve pratique)</string>
+    <string name="licence_grants">Inclut %1$s</string>
+    <string name="licence_stopping_title">Calculateur de distance d\'arrêt</string>
+    <string name="licence_speed_value">Vitesse : %1$d km/h</string>
+    <string name="licence_reaction">Réaction (1 s)</string>
+    <string name="licence_dry_total">Total sec</string>
+    <string name="licence_wet_total">Total mouillé</string>
+    <string name="licence_stopping_note">Basé sur la formule pédagogique du Ministère du Transport. Sur route mouillée, la distance augmente d\'environ 65 %%.</string>
+    <string name="licence_fines_title">Classes d\'amendes (Loi 52-05)</string>
+    <string name="licence_fine_degree">Infraction de %1$de classe</string>
+    <string name="licence_fine_24h">Paiement sous 24 h</string>
+    <string name="licence_fine_15d">Paiement sous 15 jours</string>
+    <string name="licence_points_title">Retraits de points principaux</string>
+    <string name="licence_pt_dui">Conduite sous l\'emprise de l\'alcool</string>
+    <string name="licence_pt_speed50">Excès de vitesse +50 km/h</string>
+    <string name="licence_pt_redlight">Feu rouge ou stop grillé</string>
+    <string name="licence_pt_wrongway">Circulation en sens interdit</string>
+    <string name="licence_pt_lights">Conduite de nuit sans éclairage</string>
+    <string name="licence_pt_helmet">Conduite sans casque</string>
+    <string name="licence_pt_phone">Téléphone tenu en main</string>
+    <string name="licence_autoroute_title">Règle autoroute</string>
+    <string name="licence_autoroute_body">Un deux-roues doit faire au moins %1$d cm³ et pouvoir maintenir %2$d km/h pour circuler légalement sur les autoroutes marocaines.</string>
 </resources>

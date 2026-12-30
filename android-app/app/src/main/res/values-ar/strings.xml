@@ -553,4 +553,85 @@
     <string name="compare_carb">مكربن</string>
     <string name="compare_inj">حقن</string>
     <string name="compare_yours">سكوترك</string>
+
+    <!-- الجدول الزمني للصيانة وقائمة فحص السكوتر المستعمل -->
+    <string name="service_tab_timeline">المسار</string>
+    <string name="used_check_title">قائمة فحص السكوتر المستعمل</string>
+    <string name="used_check_complete">اكتمل الفحص الأساسي</string>
+    <string name="used_check_progress">%1$d / %2$d تم فحصها</string>
+    <string name="used_check_bought_at">شراء عند %1$s</string>
+    <string name="used_check_body">افحص أو استبدل هذه القطع الأساسية بعد شراء سكوتر مستعمل لتبدأ سجل الصيانة من نقطة واضحة.</string>
+    <string name="used_check_mark_done">تم</string>
+    <string name="used_check_done_body">تم تسجيل جميع الفحوصات الأولية. جدول الصيانة مضبوط الآن بشكل سليم.</string>
+    <string name="timeline_title">مسار الصيانة</string>
+    <string name="timeline_current_km">العداد الحالي: %1$s</string>
+    <string name="timeline_empty">أضف فترات صيانة بالكيلومتر لعرض المحطات القادمة.</string>
+    <string name="timeline_state_done">مكتمل</string>
+    <string name="timeline_state_due">مستحق الآن</string>
+    <string name="timeline_state_soon">قريبًا</string>
+    <string name="timeline_state_upcoming">قادم</string>
+
+    <!-- أدلة زيت المحرك وناقل الحركة -->
+    <string name="care_oil_guide_title">دليل زيت المحرك</string>
+    <string name="care_oil_guide_sub">تغيير الزيت خطوة بخطوة ونصائح حرارة الصيف</string>
+    <string name="care_oil_spec_label">الزيت الموصى به</string>
+    <string name="care_oil_cap_label">سعة الزيت</string>
+    <string name="care_oil_heat_title">نصيحة الطقس الحار</string>
+    <string name="care_oil_heat_body">في حرارة الصيف بالمغرب والازدحام، افحص مستوى الزيت أسبوعيًا وقلّص فترة التغيير بنسبة 20–25%% باستخدام زيت 4T تخليقي 10W-40 أو 10W-50.</string>
+    <string name="care_steps_title">الخطوات العملية</string>
+    <string name="care_oil_step_1">ضع السكوتر على الحامل الأوسط على أرض مستوية والمحرك مطفأ ودافئ قليلًا (انتبه لحرارة العادم).</string>
+    <string name="care_oil_step_2">افتح مقياس الزيت وضع وعاء التصريف أسفل المحرك.</string>
+    <string name="care_oil_step_3">فك برغي التصريف واترك الزيت القديم يخرج بالكامل، ثم نظّف المصفاة وأعد تركيبها.</string>
+    <string name="care_oil_step_4">أحكم شد برغي التصريف واملأ الكمية الموصى بها من زيت 4T الجديد.</string>
+    <string name="care_oil_step_5">شغّل المحرك دقيقة واحدة ثم أطفئه 30 ثانية وأعد فحص المستوى بوضع المقياس دون ربطه.</string>
+    <string name="care_oil_log_action">تسجيل تغيير زيت المحرك</string>
+
+    <string name="care_cvt_guide_title">دليل ناقل الحركة وزيت التروس</string>
+    <string name="care_cvt_guide_sub">تغيير زيت التروس وفحص سير وبكرات CVT</string>
+    <string name="care_cvt_oil_label">مواصفة زيت التروس</string>
+    <string name="care_cvt_signs_title">علامات تآكل CVT</string>
+    <string name="care_cvt_signs_body">ضعف الانطلاق أو ارتفاع دوران المحرك دون تسارع أو اهتزاز عند الإقلاع أو صفير من الغطاء الأيسر يعني ضرورة فحص السير والبكرات والقابض.</string>
+    <string name="care_cvt_step_1">ضع السكوتر على الحامل الأوسط على أرض مستوية وانتظر 2–3 دقائق بعد إطفاء المحرك.</string>
+    <string name="care_cvt_step_2">ضع وعاء أسفل علبة التروس الخلفية، افتح برغي التعبئة العلوي أولًا ثم برغي التصريف السفلي.</string>
+    <string name="care_cvt_step_3">اترك الزيت القديم يتصرف بالكامل، ثم أعد تركيب وشد برغي التصريف السفلي.</string>
+    <string name="care_cvt_step_4">اضغط زيت تروس SAE 80W-90 / 85W-140 عبر فتحة التعبئة حتى يصل الزيت إلى حافتها السفلية.</string>
+    <string name="care_cvt_step_5">أحكم شد برغي التعبئة وامسح أي بقايا زيت وتأكد من عدم وجود تسريب بعد قيادة قصيرة.</string>
+    <string name="care_cvt_log_action">تسجيل تغيير زيت التروس</string>
+
+    <!-- رخصة السياقة ومدونة السير (المغرب القانون 52-05) -->
+    <string name="licence_title">رخصة السياقة ومدونة السير</string>
+    <string name="licence_more_sub">أصناف AM / A1 / A، الغرامات، النقط ومسافة التوقف</string>
+    <string name="licence_for_your_scooter">الرخصة المطلوبة: الصنف %1$s</string>
+    <string name="licence_for_your_scooter_body">لسكوترك بسعة %1$d سم³ في المغرب، أقل رخصة مطلوبة هي الصنف %2$s (القانون 52-05).</string>
+    <string name="licence_categories_title">أصناف رخص السياقة (المغرب)</string>
+    <string name="licence_cat_header">الصنف %1$s</string>
+    <string name="licence_your_cat">سكوترك</string>
+    <string name="licence_min_age">%1$d سنة+</string>
+    <string name="licence_desc_am">الدراجات بمحرك والسكوتر حتى 50 سم³ (السرعة القصوى 50 كم/س).</string>
+    <string name="licence_desc_a1">الدراجات النارية الخفيفة والسكوتر من 51 إلى 125 سم³.</string>
+    <string name="licence_desc_a">جميع الدراجات النارية والماكسي سكوتر فوق 125 سم³.</string>
+    <string name="licence_desc_b">السيارات الخفيفة — تخوّل أيضًا قيادة الصنف AM (حتى 50 سم³).</string>
+    <string name="licence_probation">فترة اختبارية %1$d سنوات · %2$d نقطة</string>
+    <string name="licence_no_practical">امتحان نظري فقط (دون اختبار تطبيقي)</string>
+    <string name="licence_grants">يشمل %1$s</string>
+    <string name="licence_stopping_title">حاسبة مسافة التوقف</string>
+    <string name="licence_speed_value">السرعة: %1$d كم/س</string>
+    <string name="licence_reaction">رد الفعل (1 ث)</string>
+    <string name="licence_dry_total">طريق جاف</string>
+    <string name="licence_wet_total">طريق مبلل</string>
+    <string name="licence_stopping_note">وفق الصيغة البيداغوجية لوزارة النقل. الطريق المبلل يزيد مسافة التوقف بنحو 65%%.</string>
+    <string name="licence_fines_title">درجات الغرامات (القانون 52-05)</string>
+    <string name="licence_fine_degree">مخالفة من الدرجة %1$d</string>
+    <string name="licence_fine_24h">الأداء خلال 24 ساعة</string>
+    <string name="licence_fine_15d">الأداء خلال 15 يومًا</string>
+    <string name="licence_points_title">أبرز حالات سحب النقط</string>
+    <string name="licence_pt_dui">السياقة تحت تأثير الكحول</string>
+    <string name="licence_pt_speed50">تجاوز السرعة بأكثر من 50 كم/س</string>
+    <string name="licence_pt_redlight">تجاوز الضوء الأحمر أو علامة قف</string>
+    <string name="licence_pt_wrongway">السير في الاتجاه الممنوع</string>
+    <string name="licence_pt_lights">السير ليلًا دون أضواء</string>
+    <string name="licence_pt_helmet">السياقة دون خوذة واقية</string>
+    <string name="licence_pt_phone">استعمال الهاتف باليد أثناء السياقة</string>
+    <string name="licence_autoroute_title">قاعدة الطريق السيار</string>
+    <string name="licence_autoroute_body">يشترط لدخول الطريق السيار بالمغرب أن تكون سعة الدراجة %1$d سم³ على الأقل وقادرة على بلوغ %2$d كم/س.</string>
 </resources>

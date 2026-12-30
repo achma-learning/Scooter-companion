@@ -49,4 +49,7 @@ sealed class Routes(val route: String) {
     data object Seasons : Routes("seasons")
     data object Parts : Routes("parts")
     data object Gear : Routes("gear")
+    data object Licence : Routes("licence")
+    data object EngineOilCare : Routes("care/oil")
+    data object TransmissionCare : Routes("care/transmission")
 }

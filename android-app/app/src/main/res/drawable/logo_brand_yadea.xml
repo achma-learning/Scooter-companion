@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#FF0284C7"
+        android:pathData="M12,0L36,0Q48,0 48,12L48,36Q48,48 36,48L12,48Q0,48 0,36L0,12Q0,0 12,0Z" />
+    <!-- Electric mobility Y-bolt emblem (Yadea heritage) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,11L19,11L24,21L29,11L36,11L27,27L27,37L21,37L21,27Z" />
+    <path
+        android:fillColor="#FF2EE6B8"
+        android:pathData="M23,28L30,28L25,38L26.5,31L22,31Z" />
+</vector>

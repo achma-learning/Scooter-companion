@@ -64,6 +64,7 @@ import io.github.achmalearning.scootercompanion.domain.DueStatus
 import io.github.achmalearning.scootercompanion.domain.StampState
 import io.github.achmalearning.scootercompanion.domain.TaskStatus
 import io.github.achmalearning.scootercompanion.ui.common.appViewModel
+import io.github.achmalearning.scootercompanion.ui.components.BrandHeaderPill
 import io.github.achmalearning.scootercompanion.ui.components.Callout
 import io.github.achmalearning.scootercompanion.ui.components.HealthRing
 import io.github.achmalearning.scootercompanion.ui.components.IconBadge
@@ -121,6 +122,10 @@ fun GarageScreen(nav: GarageNav) {
                 Column(Modifier.padding(18.dp)) {
                     Row(verticalAlignment = Alignment.Top) {
                         Column(Modifier.weight(1f)) {
+                            if (s.profile.brand.isNotBlank()) {
+                                BrandHeaderPill(brand = s.profile.brand, onClick = nav.openProfile)
+                                VSpace(6.dp)
+                            }
                             Text(name, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
                             val sub = listOf(
                                 if (s.profile.nickname.isNotBlank()) listOf(s.profile.brand, s.profile.model).filter { it.isNotBlank() }.joinToString(" ") else "",

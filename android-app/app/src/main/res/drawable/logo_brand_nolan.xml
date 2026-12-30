@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#FF0F172A"
+        android:pathData="M12,0L36,0Q48,0 48,12L48,36Q48,48 36,48L12,48Q0,48 0,36L0,12Q0,0 12,0Z" />
+    <!-- Sleek helmet silhouette with Italian racing stripes (Nolan heritage) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M24,10C15.5,10 10,16.5 10,25C10,31 13,35 17,36L20,30L37,27C37,16.5 32,10 24,10Z" />
+    <path
+        android:fillColor="#FF38BDF8"
+        android:pathData="M22,20L36.5,20C36.8,22.2 37,24 37,26L21,28.5Z" />
+    <!-- Subtle Italian tricolor bar -->
+    <path android:fillColor="#FF16A34A" android:pathData="M12,38L20,38L20,41L12,41Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M20,38L28,38L28,41L20,41Z" />
+    <path android:fillColor="#FFDC2626" android:pathData="M28,38L36,38L36,41L28,41Z" />
+</vector>

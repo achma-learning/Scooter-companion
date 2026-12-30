@@ -72,7 +72,10 @@ import io.github.achmalearning.scootercompanion.ui.components.BackTopBar
 import io.github.achmalearning.scootercompanion.ui.components.Callout
 import io.github.achmalearning.scootercompanion.ui.components.DateField
 import io.github.achmalearning.scootercompanion.ui.components.EmptyState
+import io.github.achmalearning.scootercompanion.ui.components.GearBrandBadge
 import io.github.achmalearning.scootercompanion.ui.components.IconBadge
+import io.github.achmalearning.scootercompanion.ui.components.InsurerLogoBadge
+import io.github.achmalearning.scootercompanion.ui.components.moroccanInsurers
 import io.github.achmalearning.scootercompanion.ui.components.Money
 import io.github.achmalearning.scootercompanion.ui.components.NumberField
 import io.github.achmalearning.scootercompanion.ui.components.Panel
@@ -200,7 +203,7 @@ fun InsuranceScreen(onBack: () -> Unit) {
                 val active = p.startDate <= s.today && policy.endDate >= s.today
                 Panel(onClick = { editing = p }, modifier = Modifier.padding(vertical = 4.dp)) {
                     Row(Modifier.padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
-                        IconBadge(Icons.Filled.Shield, if (active) colors.ok else MaterialTheme.colorScheme.onSurfaceVariant)
+                        InsurerLogoBadge(p.insurer, if (active) colors.ok else MaterialTheme.colorScheme.onSurfaceVariant)
                         Column(Modifier.weight(1f).padding(start = 12.dp)) {
                             Text(
                                 listOf(formatMoney(p.totalPaid), monthsLabel(p.months)).joinToString(" · "),
@@ -328,6 +331,11 @@ private fun InsuranceDialog(
                     }
                 }
                 OutlinedTextField(insurer, { insurer = it }, label = { Text(stringResource(R.string.ins_insurer)) }, singleLine = true, modifier = Modifier.fillMaxWidth())
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    moroccanInsurers.forEach { name ->
+                        SuggestionChip(onClick = { insurer = name }, label = { Text(name) })
+                    }
+                }
                 OutlinedTextField(number, { number = it }, label = { Text(stringResource(R.string.ins_policy)) }, singleLine = true, modifier = Modifier.fillMaxWidth())
             }
         },
@@ -441,7 +449,7 @@ fun RecommendationsScreen(onBack: () -> Unit, logTyres: (String) -> Unit) {
                 Panel(modifier = Modifier.padding(vertical = 6.dp)) {
                     Column(Modifier.padding(14.dp)) {
                         Row(verticalAlignment = Alignment.CenterVertically) {
-                            IconBadge(Icons.Filled.ThumbUp, MaterialTheme.colorScheme.primary)
+                            GearBrandBadge(r.name.pick())
                             Text(r.name.pick(), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold, modifier = Modifier.padding(start = 12.dp))
                         }
                         VSpace(6.dp)

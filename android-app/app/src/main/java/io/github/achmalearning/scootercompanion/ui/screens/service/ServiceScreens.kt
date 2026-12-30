@@ -81,13 +81,36 @@ import io.github.achmalearning.scootercompanion.ui.screens.garage.GarageViewMode
 import io.github.achmalearning.scootercompanion.ui.screens.garage.TaskRow
 import io.github.achmalearning.scootercompanion.ui.theme.LocalStatusColors
 
-/** "Service" tab: what's due (grouped by status) and the logbook history. */
+/** "Service" tab: what's due (grouped by status), mileage timeline, and logbook history. */
 @Composable
-fun ServiceScreen(openTask: (String) -> Unit, logService: (entryId: Long?) -> Unit) {
+fun ServiceScreen(
+    openTask: (String) -> Unit,
+    logService: (entryId: Long?) -> Unit,
+    openOilGuide: () -> Unit = {},
+    openTransmissionGuide: () -> Unit = {}
+) {
     val context = LocalContext.current
     val vm = appViewModel { GarageViewModel(context, it) }
     val s = vm.state.collectAsStateWithLifecycle().value ?: return
     var tab by rememberSaveable { mutableStateOf(0) }
+    val records = remember(s.entries) {
+        s.entries.map { io.github.achmalearning.scootercompanion.domain.ServiceRecord(date = it.date, km = it.km, tasks = it.taskIds.toSet()) }
+    }
+    val usedChecklist = remember(s.profile.boughtUsed, s.profile.purchaseKm, s.tasks, records) {
+        io.github.achmalearning.scootercompanion.domain.CareTimeline.usedBaselineChecklist(
+            boughtUsed = s.profile.boughtUsed,
+            availableTasks = s.tasks,
+            records = records,
+            purchaseKm = s.profile.purchaseKm
+        )
+    }
+    val timeline = remember(s.currentKm, s.tasks, s.statuses) {
+        io.github.achmalearning.scootercompanion.domain.CareTimeline.evolutionTimeline(
+            currentKm = s.currentKm,
+            tasks = s.tasks,
+            statuses = s.statuses
+        )
+    }
 
     Scaffold(
         floatingActionButton = {
@@ -97,41 +120,72 @@ fun ServiceScreen(openTask: (String) -> Unit, logService: (entryId: Long?) -> Un
         Column(Modifier.fillMaxSize().padding(padding)) {
             TabRow(selectedTabIndex = tab) {
                 Tab(selected = tab == 0, onClick = { tab = 0 }, text = { Text(stringResource(R.string.service_tab_due)) })
-                Tab(selected = tab == 1, onClick = { tab = 1 }, text = { Text(stringResource(R.string.service_tab_history, s.entries.size)) })
+                Tab(selected = tab == 1, onClick = { tab = 1 }, text = { Text(stringResource(R.string.service_tab_timeline)) })
+                Tab(selected = tab == 2, onClick = { tab = 2 }, text = { Text(stringResource(R.string.service_tab_history, s.entries.size)) })
             }
-            if (tab == 0) {
-                LazyColumn(contentPadding = ScreenPadding) {
-                    item {
-                        Text(
-                            stringResource(R.string.service_intervals_hint, formatKm(s.currentKm)),
-                            style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            modifier = Modifier.padding(top = 8.dp)
-                        )
-                    }
-                    for (status in DueStatus.entries) {
-                        val group = s.statuses.filter { it.status == status }
-                        if (group.isEmpty()) continue
-                        item(key = "h$status") {
-                            SectionTitle(
-                                stringResource(
-                                    when (status) {
-                                        DueStatus.OVERDUE -> R.string.service_group_due
-                                        DueStatus.SOON -> R.string.service_group_soon
-                                        DueStatus.OK -> R.string.service_group_ok
-                                    }
-                                ) + " · ${group.size}"
+            when (tab) {
+                0 -> {
+                    LazyColumn(contentPadding = ScreenPadding) {
+                        if (usedChecklist.isNotEmpty()) {
+                            item(key = "used_baseline") {
+                                UsedScooterBaselineCard(
+                                    items = usedChecklist,
+                                    purchaseKm = s.profile.purchaseKm,
+                                    onMarkDone = { vm.markTaskDone(it) }
+                                )
+                            }
+                        }
+                        item {
+                            Text(
+                                stringResource(R.string.service_intervals_hint, formatKm(s.currentKm)),
+                                style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                modifier = Modifier.padding(top = 8.dp)
                             )
                         }
-                        items(group, key = { it.task.id }) { TaskRow(it) { openTask(it.task.id) } }
+                        for (status in DueStatus.entries) {
+                            val group = s.statuses.filter { it.status == status }
+                            if (group.isEmpty()) continue
+                            item(key = "h$status") {
+                                SectionTitle(
+                                    stringResource(
+                                        when (status) {
+                                            DueStatus.OVERDUE -> R.string.service_group_due
+                                            DueStatus.SOON -> R.string.service_group_soon
+                                            DueStatus.OK -> R.string.service_group_ok
+                                        }
+                                    ) + " · ${group.size}"
+                                )
+                            }
+                            items(group, key = { it.task.id }) { TaskRow(it) { openTask(it.task.id) } }
+                        }
                     }
                 }
-            } else {
-                LazyColumn(contentPadding = ScreenPadding) {
-                    if (s.entries.isEmpty()) item {
-                        EmptyState(Icons.Filled.Build, stringResource(R.string.service_empty_title), stringResource(R.string.service_empty_text))
+                1 -> {
+                    LazyColumn(contentPadding = ScreenPadding) {
+                        item(key = "care_timeline") {
+                            CareEvolutionTimelineCard(
+                                currentKm = s.currentKm,
+                                milestones = timeline,
+                                onOpenTask = openTask
+                            )
+                        }
+                        item(key = "care_guides") {
+                            CareGuidesShortcuts(
+                                isElectric = s.spec.isElectric,
+                                onOpenEngineOilGuide = openOilGuide,
+                                onOpenTransmissionGuide = openTransmissionGuide
+                            )
+                        }
                     }
-                    items(s.entries, key = { it.id }) { entry ->
-                        ServiceHistoryRow(entry, vm, onClick = { logService(entry.id) })
+                }
+                else -> {
+                    LazyColumn(contentPadding = ScreenPadding) {
+                        if (s.entries.isEmpty()) item {
+                            EmptyState(Icons.Filled.Build, stringResource(R.string.service_empty_title), stringResource(R.string.service_empty_text))
+                        }
+                        items(s.entries, key = { it.id }) { entry ->
+                            ServiceHistoryRow(entry, vm, onClick = { logService(entry.id) })
+                        }
                     }
                 }
             }

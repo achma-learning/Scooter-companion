@@ -53,6 +53,8 @@ import io.github.achmalearning.scootercompanion.ui.screens.garage.GarageScreen
 import io.github.achmalearning.scootercompanion.ui.screens.garage.PassportScreen
 import io.github.achmalearning.scootercompanion.ui.screens.garage.WalletScreen
 import io.github.achmalearning.scootercompanion.ui.screens.guide.ChecklistScreen
+import io.github.achmalearning.scootercompanion.ui.screens.guide.DrivingLicenceGuideScreen
+import io.github.achmalearning.scootercompanion.ui.screens.guide.EngineOilCareScreen
 import io.github.achmalearning.scootercompanion.ui.screens.guide.FailureModesScreen
 import io.github.achmalearning.scootercompanion.ui.screens.guide.GearScreen
 import io.github.achmalearning.scootercompanion.ui.screens.guide.GuideDetailScreen
@@ -63,6 +65,7 @@ import io.github.achmalearning.scootercompanion.ui.screens.guide.OilsScreen
 import io.github.achmalearning.scootercompanion.ui.screens.guide.PartsScreen
 import io.github.achmalearning.scootercompanion.ui.screens.guide.SeasonsScreen
 import io.github.achmalearning.scootercompanion.ui.screens.guide.SpecsScreen
+import io.github.achmalearning.scootercompanion.ui.screens.guide.TransmissionCareScreen
 import io.github.achmalearning.scootercompanion.ui.screens.guide.TroubleTreeScreen
 import io.github.achmalearning.scootercompanion.ui.screens.guide.TroubleshootScreen
 import io.github.achmalearning.scootercompanion.ui.screens.home.ManualHubScreen
@@ -196,7 +199,12 @@ private fun MainNav() {
                 )
             }
             composable(Routes.Service.route) {
-                ServiceScreen(openTask = { open(Routes.Task.build(it)) }, logService = { open(Routes.LogService.build(entry = it)) })
+                ServiceScreen(
+                    openTask = { open(Routes.Task.build(it)) },
+                    logService = { open(Routes.LogService.build(entry = it)) },
+                    openOilGuide = { open(Routes.EngineOilCare.route) },
+                    openTransmissionGuide = { open(Routes.TransmissionCare.route) }
+                )
             }
             composable(Routes.Manual.route) {
                 ManualHubScreen(
@@ -237,7 +245,8 @@ private fun MainNav() {
                         compare = { open(Routes.Compare.route) },
                         recommendations = { open(Routes.Recommendations.route) },
                         stats = { nav.switchTab(Routes.Stats.route) },
-                        guide = { open(if (agility) Routes.Guide.route else Routes.Checklist.route) }
+                        guide = { open(if (agility) Routes.Guide.route else Routes.Checklist.route) },
+                        licence = { open(Routes.Licence.route) }
                     )
                 )
             }
@@ -331,6 +340,19 @@ private fun MainNav() {
             composable(Routes.Seasons.route) { SeasonsScreen(onBack = back) }
             composable(Routes.Parts.route) { PartsScreen(onBack = back) }
             composable(Routes.Gear.route) { GearScreen(onBack = back) }
+            composable(Routes.Licence.route) { DrivingLicenceGuideScreen(onBack = back) }
+            composable(Routes.EngineOilCare.route) {
+                EngineOilCareScreen(
+                    onBack = back,
+                    onLogOilChange = { open(Routes.LogService.build(task = "engine-oil")) }
+                )
+            }
+            composable(Routes.TransmissionCare.route) {
+                TransmissionCareScreen(
+                    onBack = back,
+                    onLogGearOil = { open(Routes.LogService.build(task = "gear-oil")) }
+                )
+            }
         }
     }
 }

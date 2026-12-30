@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#FF005A70"
+        android:pathData="M12,0L36,0Q48,0 48,12L48,36Q48,48 36,48L12,48Q0,48 0,36L0,12Q0,0 12,0Z" />
+    <!-- Twin horizon chevron waves (AtlantaSanad teal & warm orange identity) -->
+    <path
+        android:fillColor="#FFF37021"
+        android:pathData="M9,32L24,11L39,32L32,32L24,20L16,32Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M14,35L34,35L34,38.5L14,38.5Z" />
+</vector>

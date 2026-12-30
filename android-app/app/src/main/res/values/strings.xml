@@ -556,4 +556,85 @@
     <string name="compare_carb">carburettor</string>
     <string name="compare_inj">injection</string>
     <string name="compare_yours">your scooter</string>
+
+    <!-- Care timeline & used-scooter baseline checklist (ported from v2) -->
+    <string name="service_tab_timeline">Timeline</string>
+    <string name="used_check_title">Used scooter reset checklist</string>
+    <string name="used_check_complete">Used scooter baseline complete</string>
+    <string name="used_check_progress">%1$d / %2$d checked</string>
+    <string name="used_check_bought_at">Bought at %1$s</string>
+    <string name="used_check_body">Verify or replace these essentials after buying a used scooter so your service book starts from a known baseline.</string>
+    <string name="used_check_mark_done">Done</string>
+    <string name="used_check_done_body">All baseline checks are logged. Your maintenance schedule is now calibrated from a clean slate.</string>
+    <string name="timeline_title">Maintenance evolution</string>
+    <string name="timeline_current_km">Current odometer: %1$s</string>
+    <string name="timeline_empty">Add km-based maintenance intervals to see your upcoming milestones.</string>
+    <string name="timeline_state_done">Done</string>
+    <string name="timeline_state_due">Due now</string>
+    <string name="timeline_state_soon">Due soon</string>
+    <string name="timeline_state_upcoming">Upcoming</string>
+
+    <!-- Engine oil & transmission care guides -->
+    <string name="care_oil_guide_title">Engine oil care guide</string>
+    <string name="care_oil_guide_sub">Step-by-step drain, viscosity &amp; Moroccan heat tips</string>
+    <string name="care_oil_spec_label">Recommended oil</string>
+    <string name="care_oil_cap_label">Oil capacity</string>
+    <string name="care_oil_heat_title">Hot-climate tip</string>
+    <string name="care_oil_heat_body">In Moroccan summer heat and stop-and-go traffic, check oil level weekly and shorten oil changes by 20–25%% using 10W-40 or 10W-50 4T synthetic oil.</string>
+    <string name="care_steps_title">Step-by-step procedure</string>
+    <string name="care_oil_step_1">Place the scooter on its centre stand on level ground with the engine off and slightly warm (watch out for the hot exhaust).</string>
+    <string name="care_oil_step_2">Unscrew the dipstick and place a drain pan under the engine.</string>
+    <string name="care_oil_step_3">Remove the drain bolt and drain the old oil completely. Clean the strainer screen and reinstall it.</string>
+    <string name="care_oil_step_4">Tighten the drain bolt and refill with the recommended volume of fresh 4T scooter oil.</string>
+    <string name="care_oil_step_5">Run the engine for 1 minute, stop for 30 seconds, then re-check the level with the dipstick resting on the threads (not screwed in).</string>
+    <string name="care_oil_log_action">Log engine oil change</string>
+
+    <string name="care_cvt_guide_title">Transmission &amp; gear oil guide</string>
+    <string name="care_cvt_guide_sub">Final drive oil change &amp; CVT belt/roller checks</string>
+    <string name="care_cvt_oil_label">Gear oil spec</string>
+    <string name="care_cvt_signs_title">CVT wear warning signs</string>
+    <string name="care_cvt_signs_body">Sluggish take-off, high RPM with low speed, vibration at start, or squealing from the left cover mean it is time to inspect the belt, rollers, and clutch shoes.</string>
+    <string name="care_cvt_step_1">Place the scooter on its centre stand on level ground and wait 2–3 minutes after stopping the engine.</string>
+    <string name="care_cvt_step_2">Put a drain pan under the rear gearbox, remove the upper filler/check bolt first, then the lower drain bolt.</string>
+    <string name="care_cvt_step_3">Let the old gear oil drain completely, then reinstall and tighten the lower drain bolt.</string>
+    <string name="care_cvt_step_4">Squeeze fresh SAE 80W-90 / 85W-140 gear oil into the filler hole until it just reaches the lower edge.</string>
+    <string name="care_cvt_step_5">Tighten the filler bolt, wipe any oil residue cleanly, and check for leaks after a short ride.</string>
+    <string name="care_cvt_log_action">Log gear oil change</string>
+
+    <!-- Driving licence & road-law guide (Morocco Law 52-05 / 116.14) -->
+    <string name="licence_title">Driving licence &amp; road law</string>
+    <string name="licence_more_sub">Permis AM / A1 / A, fines, points &amp; stopping distance</string>
+    <string name="licence_for_your_scooter">Minimum licence: Category %1$s</string>
+    <string name="licence_for_your_scooter_body">For your %1$d cc scooter in Morocco, the minimum required licence is Category %2$s (Law 52-05).</string>
+    <string name="licence_categories_title">Licence categories (Morocco)</string>
+    <string name="licence_cat_header">Category %1$s</string>
+    <string name="licence_your_cat">Your scooter</string>
+    <string name="licence_min_age">Age %1$d+</string>
+    <string name="licence_desc_am">Mopeds &amp; 50 cc scooters (≤50 cc, max 50 km/h).</string>
+    <string name="licence_desc_a1">Light motorcycles &amp; scooters from 51 to 125 cc.</string>
+    <string name="licence_desc_a">All motorcycles and maxi-scooters above 125 cc.</string>
+    <string name="licence_desc_b">Passenger cars — also allows riding Category AM (≤50 cc).</string>
+    <string name="licence_probation">%1$d-year probation · %2$d pts</string>
+    <string name="licence_no_practical">Theory exam only (no practical test)</string>
+    <string name="licence_grants">Includes %1$s</string>
+    <string name="licence_stopping_title">Stopping distance calculator</string>
+    <string name="licence_speed_value">Speed: %1$d km/h</string>
+    <string name="licence_reaction">Reaction (1s)</string>
+    <string name="licence_dry_total">Dry total</string>
+    <string name="licence_wet_total">Wet total</string>
+    <string name="licence_stopping_note">Based on the Ministry of Transport pedagogical formula. Wet roads add ~65%% to stopping distance.</string>
+    <string name="licence_fines_title">Traffic fine tiers (Law 52-05)</string>
+    <string name="licence_fine_degree">Class %1$d offence</string>
+    <string name="licence_fine_24h">Paid within 24 h</string>
+    <string name="licence_fine_15d">Paid within 15 days</string>
+    <string name="licence_points_title">Key point deductions</string>
+    <string name="licence_pt_dui">Driving under the influence</string>
+    <string name="licence_pt_speed50">Speeding +50 km/h over limit</string>
+    <string name="licence_pt_redlight">Running a red light / stop sign</string>
+    <string name="licence_pt_wrongway">Riding the wrong way</string>
+    <string name="licence_pt_lights">Riding at night without lights</string>
+    <string name="licence_pt_helmet">Riding without a helmet</string>
+    <string name="licence_pt_phone">Holding a phone while riding</string>
+    <string name="licence_autoroute_title">Motorway (Autoroute) rule</string>
+    <string name="licence_autoroute_body">Two-wheelers must be at least %1$d cc and able to maintain %2$d km/h to legally enter Moroccan motorways.</string>
 </resources>

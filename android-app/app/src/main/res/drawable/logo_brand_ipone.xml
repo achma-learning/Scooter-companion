@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#FF111827"
+        android:pathData="M12,0L36,0Q48,0 48,12L48,36Q48,48 36,48L12,48Q0,48 0,36L0,12Q0,0 12,0Z" />
+    <!-- Racing droplet + red chevron slash (IPONE heritage) -->
+    <path
+        android:fillColor="#FFE11D48"
+        android:pathData="M24,7L36,24C36,31 30.6,37 24,37C17.4,37 12,31 12,24Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M21,17L27,17L27,31L21,31Z" />
+    <path
+        android:fillColor="#FFFBBF24"
+        android:pathData="M14,39L34,39L31,42L17,42Z" />
+</vector>
