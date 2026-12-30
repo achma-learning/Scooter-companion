@@ -383,7 +383,7 @@ fun OilsScreen(onBack: () -> Unit) {
             item {
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 8.dp)) {
                     OilCard("Engine oil", "10W-40 → 10W-60", "700 ml · JASO MB\nDrain: right, 17 mm\nEvery 2,000 km", Modifier.weight(1f))
-                    OilCard("Gear oil", "80W-90 GL-4", "120-150 ml\nDrain: left rear, 12 mm\nEvery 4,000 km", Modifier.weight(1f))
+                    OilCard("Gear oil", "80W-90 GL-4", "100 ml (Euro 5: 150 ml)\nDrain: left rear, 12 mm\nEvery 4,000 km", Modifier.weight(1f))
                 }
                 Callout("Never mix them", "Gear oil in the engine starves the cam and valves; engine oil in the gearbox lacks EP additives and pits the gears. Label your bottles ENGINE and GEARS.", colors.due)
                 SectionTitle("What to pour, when")
