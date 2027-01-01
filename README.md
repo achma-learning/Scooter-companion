@@ -1,4 +1,4 @@
-# Scooter Companion
+# Scooter Companion - PAUSED
 
 An offline Android app that tracks **every cost of owning a scooter**: the purchase, fuel,
 maintenance, insurance, gear, accessories and fines. It shows where the money goes each month
